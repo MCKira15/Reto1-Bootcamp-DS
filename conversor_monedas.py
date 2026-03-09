@@ -14,13 +14,13 @@ while(selec != 3):
         print(f'Ha seleccionado la opción 1, ingrese la cantidad en soles')
         sol = int(input())
         conv = sol / tipo_cambio
-        print(f'El valor de S/.{sol} a soles es: ${conv}')
+        print(f'El valor de S/.{sol} a dolar/es es: ${conv}')
     
     elif selec == 2:
         print(f'Ha seleccionado la opción 2, ingrese la cantidad en dolares')
         dolar = int(input()) 
         conv = tipo_cambio * dolar
-        print(f'El valor de ${dolar} a soles es: S/.{conv}')
+        print(f'El valor de ${dolar} a sol/es es: S/.{conv}')
     
     elif selec == 3:
         print("Hasta luego")
